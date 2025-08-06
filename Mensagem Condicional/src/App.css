@@ -1,0 +1,19 @@
+/* src/App.css */
+.container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.container h1 {
+  color: #333;
+  text-align: center;
+}
+
+.container h3 {
+  color: #666;
+  margin-top: 20px;
+}
+
+.container div {
+  margin-bottom: 20px;
+}
